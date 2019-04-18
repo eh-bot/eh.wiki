@@ -222,7 +222,7 @@ http://www.realtor.ca/
 
 > [Newfoundland, web](https://www.gov.nl.ca/immigration/immigrating-to-newfoundland-and-labrador/atlantic-immigration-pilot-program/designated-employers/)
 
-> [New Brunswickm, PDF](https://www.welcomenb.ca/content/dam/wel-bien/pdf/atlantic_immigration_pilot_project_designated_employers_list_dec2018.pdf)) 
+> [New Brunswick, PDF](https://www.welcomenb.ca/content/dam/wel-bien/pdf/atlantic_immigration_pilot_project_designated_employers_list_dec2018.pdf)) 
 
 не нужно, что делает поиск работодателя намного проще, но есть нюанс.
 
