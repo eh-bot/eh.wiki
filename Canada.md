@@ -402,7 +402,8 @@ _Что можно сделать:_
 
 <a name="history"/>
 
-Прeдыдущиe трeды
+### Прeдыдущиe трeды
+
 #01 утерян
 #02 https://arhivach.org/thread/60445/
 #03 https://arhivach.org/thread/62873/
